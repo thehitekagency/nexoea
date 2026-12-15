@@ -18,4 +18,4 @@ Nexoea had a solid product but a website that was not converting visitors into d
 - Trial signups nearly doubled in the first two months after launch
 
 ---
-Project by [The Hitek Agency](https://thehitekagency.com) — a Houston-based software development company.
+Project by [The Hitek Agency](https://thehitekagency.com): a Houston-based software development company.
